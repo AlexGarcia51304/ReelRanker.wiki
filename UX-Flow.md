@@ -5,12 +5,12 @@ ReelRanker’s UX is designed around a simple progression: users authenticate, c
 
 ## Wireframe
 
-
+(Awaiting file upload)
 
 ---
 
 ## Flowchart
 
-
+(Awaiting file upload)
 
 ---
