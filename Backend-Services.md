@@ -22,11 +22,6 @@ ReelRanker uses **Firebase Authentication** with the **Email/Password** provider
 - Determines the active user session for review creation, friend relationships, and follower/following logic  
 - Integrates directly with FlutterFlow’s authentication widgets (Login, Signup, Forgot Password, etc.)
 
-### Custom Logic or Integrations
-- No federated providers (Google, Facebook, etc.)  
-- No multi-factor authentication  
-- No custom authentication extensions at this time
-
 ---
 
 ## Cloud Functions
@@ -141,12 +136,6 @@ ReelRanker uses **Firebase Remote Config** to manage UI label values.
 Used for storing:
 - User profile images  
 - Any additional media assets the app may accept in the future  
-
-### Crashlytics
-(Not used currently — excluded per user answers.)
-
-### Performance Monitoring
-(Not used currently — excluded per user answers.)
 
 ---
 
