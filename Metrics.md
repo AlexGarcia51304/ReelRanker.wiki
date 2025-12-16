@@ -1,5 +1,3 @@
-(Awaiting file upload)
-
 ## Description & Collection
 - Adoption Rate/Number of new users - Firebase analytics will show a graph that depicts the number of new users to an app. It can display results based on things like app version or platform and it can be viewed in timespans of day, week, and month.
 
