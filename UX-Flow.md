@@ -11,8 +11,10 @@ https://www.figma.com/design/eQOePkoMj3CDrlJQlq3Xhe/ReelRanker?node-id=0-1&t=EDq
 
 ---
 
-## Flowchart
+## Flowchart/Storyboard
 
-(Awaiting file upload)
+The flowchart/storyboard from FlutterFlow can be viewed at the following link:
+
+https://github.com/AlexGarcia51304/ReelRanker/blob/main/wiki_assets/FlutterFlow_Storyboard.pdf
 
 ---
