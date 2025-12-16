@@ -5,7 +5,9 @@ ReelRanker’s UX is designed around a simple progression: users authenticate, c
 
 ## Wireframe
 
-(Awaiting file upload)
+The original wireframe for the project was created on Figma and can be viewed at the following link: 
+
+https://www.figma.com/design/eQOePkoMj3CDrlJQlq3Xhe/ReelRanker?node-id=0-1&t=EDqOiRk9VDOgqfP3-1
 
 ---
 
